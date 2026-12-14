@@ -7,12 +7,35 @@
   z-index: -1;
 }
 
+// Each path is drawn with `pathLength={1}`, so the dash values below are fractions of its length.
+// The hidden start state is plain CSS (also in the server-rendered HTML), so there is no flash
+// and no dependency on hydration timing. Paths are drawn one after another (1s stagger).
+@keyframes draw {
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
 .line {
   fill: none;
   stroke: var(--text-color);
   stroke-linecap: round;
   stroke-linejoin: round;
   stroke-width: 1px;
+  stroke-dasharray: 1 2; // dash = whole path, gap larger than the path (no stray round-cap dot)
+  stroke-dashoffset: 1;
+  animation: draw 2s cubic-bezier(0.4, 0, 0.2, 1) both;
+
+  @for $i from 1 through 4 {
+    &:nth-of-type(#{$i}) {
+      animation-delay: #{$i - 1}s;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    animation: none;
+    stroke-dashoffset: 0;
+  }
 }
 
 @media (max-width: #{variables.$breakpoint-sm}) {
