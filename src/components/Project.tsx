@@ -1,21 +1,20 @@
 "use client";
 import React, { useState, useRef } from "react";
 import Image from "next/image";
-import { ChevronLeft, ChevronRight, X } from "lucide-react";
+import { ChevronLeft, ChevronRight, ExternalLink, X } from "lucide-react";
 import styles from "./Project.module.scss";
 import SectionTitle from "@/components/SectionTitle";
-import type { Dictionary } from "@/locales/translations";
+import type { Dictionary, ProjectItem } from "@/locales/translations";
 import { useMediaQuery } from "@/components/hooks/useMediaQuery";
-
-type ProjectItem = Dictionary["projects"][number];
 
 interface ProjectProps {
   number: string;
   title: string;
   projects: Dictionary["projects"];
+  labels: Dictionary["labels"];
 }
 
-const Project: React.FC<ProjectProps> = ({ number, title, projects }) => {
+const Project: React.FC<ProjectProps> = ({ number, title, projects, labels }) => {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [index, setIndex] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
@@ -60,9 +59,10 @@ const Project: React.FC<ProjectProps> = ({ number, title, projects }) => {
             />
             <div className={styles.cardBody}>
               <h3 className={styles.cardTitle}>{project.title}</h3>
+              <p className={styles.cardSummary}>{project.summary}</p>
               <div className={styles.cardCategory}>
-                {project.category.map((cat) => (
-                  <span key={cat}>{cat}</span>
+                {project.tech.map((item) => (
+                  <span key={item}>{item}</span>
                 ))}
               </div>
             </div>
@@ -74,22 +74,74 @@ const Project: React.FC<ProjectProps> = ({ number, title, projects }) => {
         <div className={styles.dialogContent}>
           <div className={styles.dialogHeader}>
             <h3 className={styles.dialogTitle}>{selectedProject?.title}</h3>
-            <button className={styles.dialogClose} onClick={handleClose} aria-label="Close">
+            <button className={styles.dialogClose} onClick={handleClose} aria-label={labels.close}>
               <X size={20} />
             </button>
           </div>
           <div className={styles.dialogBody}>
             <div className={styles.dialogRow}>
               <div className={styles.projectInfo}>
-                <p
-                  className={styles.projectDescription}
-                  dangerouslySetInnerHTML={{ __html: selectedProject?.description || "" }}
-                />
-                <div className={styles.projectCategory}>
-                  {selectedProject?.category.map((cat) => (
-                    <span key={cat}>{cat}</span>
-                  ))}
-                </div>
+                {selectedProject && (
+                  <>
+                    <p className={styles.projectDescription}>{selectedProject.summary}</p>
+
+                    {(selectedProject.role || selectedProject.period) && (
+                      <dl className={styles.projectMeta}>
+                        {selectedProject.role && (
+                          <div>
+                            <dt>{labels.role}</dt>
+                            <dd>{selectedProject.role}</dd>
+                          </div>
+                        )}
+                        {selectedProject.period && (
+                          <div>
+                            <dt>{labels.period}</dt>
+                            <dd>{selectedProject.period}</dd>
+                          </div>
+                        )}
+                      </dl>
+                    )}
+
+                    {selectedProject.requirements && selectedProject.requirements.length > 0 && (
+                      <section className={styles.projectSection}>
+                        <h4>{labels.requirements}</h4>
+                        <ul>
+                          {selectedProject.requirements.map((item) => (
+                            <li key={item}>{item}</li>
+                          ))}
+                        </ul>
+                      </section>
+                    )}
+
+                    <section className={styles.projectSection}>
+                      <h4>{labels.highlights}</h4>
+                      <ul>
+                        {selectedProject.highlights.map((item) => (
+                          <li key={item}>{item}</li>
+                        ))}
+                      </ul>
+                    </section>
+
+                    {selectedProject.links && selectedProject.links.length > 0 && (
+                      <ul className={styles.projectLinks}>
+                        {selectedProject.links.map((link) => (
+                          <li key={link.url}>
+                            <a href={link.url} target="_blank" rel="noopener noreferrer">
+                              <span>{link.label}</span>
+                              <ExternalLink size={16} />
+                            </a>
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+
+                    <div className={styles.projectCategory}>
+                      {selectedProject.tech.map((item) => (
+                        <span key={item}>{item}</span>
+                      ))}
+                    </div>
+                  </>
+                )}
               </div>
 
               {selectedProject?.images && (
@@ -106,10 +158,10 @@ const Project: React.FC<ProjectProps> = ({ number, title, projects }) => {
                         />
                         {selectedProject.images.length > 1 && (
                           <>
-                            <button className={`${styles.carouselBtn} ${styles.carouselPrev}`} onClick={handlePrev} aria-label="Previous">
+                            <button className={`${styles.carouselBtn} ${styles.carouselPrev}`} onClick={handlePrev} aria-label={labels.previous}>
                               <ChevronLeft size={20} />
                             </button>
-                            <button className={`${styles.carouselBtn} ${styles.carouselNext}`} onClick={handleNext} aria-label="Next">
+                            <button className={`${styles.carouselBtn} ${styles.carouselNext}`} onClick={handleNext} aria-label={labels.next}>
                               <ChevronRight size={20} />
                             </button>
                           </>

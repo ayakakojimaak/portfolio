@@ -43,6 +43,18 @@
       color: var(--text-color);
     }
 
+    .cardSummary {
+      font-family: variables.$font-family-text;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      color: var(--medium-emphasis);
+      margin-bottom: 0.75rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
     .cardCategory {
       display: flex;
       flex-wrap: wrap;
@@ -78,6 +90,68 @@
   line-height: 1.8;
   margin-bottom: 1.5rem;
   color: var(--text-color);
+}
+
+.projectMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 2rem;
+  margin: 0 0 1.5rem;
+  font-size: 0.9rem;
+
+  dt {
+    color: var(--medium-emphasis);
+    font-size: 0.8rem;
+  }
+
+  dd {
+    margin: 0;
+    color: var(--text-color);
+    font-weight: 500;
+  }
+}
+
+.projectSection {
+  margin-bottom: 1.5rem;
+
+  h4 {
+    font-size: 1rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+  }
+
+  ul {
+    list-style: disc;
+    padding-left: 1.2rem;
+  }
+
+  li {
+    font-family: variables.$font-family-text;
+    font-size: 0.95rem;
+    line-height: 1.7;
+    color: var(--text-color);
+    margin-bottom: 0.25rem;
+  }
+}
+
+.projectLinks {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+
+  a {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.25rem;
+    color: var(--primary-color);
+    border-bottom: 1px solid var(--primary-color);
+    font-weight: 500;
+
+    svg {
+      stroke: var(--primary-color);
+    }
+  }
 }
 
 .thumbnailContainer {
