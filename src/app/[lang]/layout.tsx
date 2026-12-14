@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { Lora, Inter } from "next/font/google";
-import { ClientLayout } from "@/app/client-layout";
+import { themeInitScript } from "@/lib/theme-script";
 import { locales, isLocale, ogLocale } from "@/i18n/config";
 import { getDictionary } from "@/i18n/dictionary";
 import "@/styles/globals.scss";
@@ -61,8 +61,11 @@ export default async function RootLayout({ children, params }: LayoutProps) {
 
   return (
     <html className={lora.variable} lang={lang} suppressHydrationWarning>
+      <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+      </head>
       <body className={inter.className} suppressHydrationWarning>
-        <ClientLayout>{children}</ClientLayout>
+        {children}
       </body>
     </html>
   );
