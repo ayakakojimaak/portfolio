@@ -1,5 +1,19 @@
 export const translations = {
   en: {
+    meta: {
+      title: "Ayaka Kojima | Front-End Developer & UI Designer",
+      description:
+        "This is the portfolio website of Ayaka Kojima, a front-end developer and UI designer with 4+ years of experience. Showcasing selected works that blend clean code with thoughtful design.",
+    },
+    sections: { "about-me": "About Me", projects: "Projects", skills: "Skills", experience: "Experience" },
+    skills: [
+      { category: "Coding Languages", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
+      { category: "Frameworks", items: ["React.js", "Next.js"] },
+      { category: "Libraries", items: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"] },
+      { category: "Design", items: ["Figma", "Framer", "Webflow", "Canva", "Adobe Illustrator", "Adobe Photoshop"] },
+      { category: "CMS", items: ["microCMS", "WordPress"] },
+      { category: "Version Control Tools", items: ["GitHub"] },
+    ],
     hero: {
       title: "Hello, I'm Ayaka Kojima",
       role1: "FRONT-END DEVELOPER",
@@ -133,6 +147,20 @@ export const translations = {
     ],
   },
   ja: {
+    meta: {
+      title: "Ayaka Kojima | フロントエンドエンジニア & UIデザイナー",
+      description:
+        "フロントエンドエンジニア／UIデザイナー Ayaka Kojima のポートフォリオサイト。デザインとコードの両面から、使いやすく魅力的なUIを実装してきた制作実績を紹介しています。",
+    },
+    sections: { "about-me": "自己紹介", projects: "プロジェクト", skills: "スキル", experience: "職務経歴" },
+    skills: [
+      { category: "プログラミング言語", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
+      { category: "フレームワーク", items: ["React.js", "Next.js"] },
+      { category: "ライブラリ", items: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"] },
+      { category: "デザイン", items: ["Figma", "Framer", "Webflow", "Canva", "Adobe Illustrator", "Adobe Photoshop"] },
+      { category: "CMS", items: ["microCMS", "WordPress"] },
+      { category: "バージョン管理", items: ["GitHub"] },
+    ],
     hero: {
       title: "Hello, I'm Ayaka Kojima",
       role1: "FRONT-END DEVELOPER",
@@ -265,3 +293,5 @@ export const translations = {
     ],
   },
 };
+
+export type Dictionary = (typeof translations)["en"];

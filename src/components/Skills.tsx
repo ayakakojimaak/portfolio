@@ -1,29 +1,25 @@
 import React from "react";
+import SectionTitle from "@/components/SectionTitle";
+import type { Dictionary } from "@/locales/translations";
 import styles from "./Skills.module.scss";
 
-const skills = {
-  "Coding Languages": ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"],
-  Frameworks: ["React.js", "Next.js"],
-  Libraries: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"],
-  Design: ["Figma", "Framer", "Webflow", "Canva", "Adobe Illustrator", "Adobe Photoshop"],
-  CMS: ["microCMS", "WordPress"],
-  "Version Control Tools": ["GitHub"],
-};
+interface SkillsProps {
+  number: string;
+  title: string;
+  groups: Dictionary["skills"];
+}
 
-const Skill = () => {
+const Skills: React.FC<SkillsProps> = ({ number, title, groups }) => {
   return (
     <section className="section" id="skills">
-      <h2 className="section-title">
-        <span className="section-number">03</span>
-        <span>Skills</span>
-      </h2>
+      <SectionTitle number={number} title={title} />
       <div>
-        {Object.entries(skills).map(([category, skillList]) => (
+        {groups.map(({ category, items }) => (
           <div className={styles.skillCategory} key={category}>
             <div className={styles.categoryTitle}>{category}</div>
             <ul className={styles.skillsList}>
-              {skillList.map((skill, index) => (
-                <li className={styles.skillItem} key={index}>
+              {items.map((skill) => (
+                <li className={styles.skillItem} key={skill}>
                   {skill}
                 </li>
               ))}
@@ -34,4 +30,5 @@ const Skill = () => {
     </section>
   );
 };
-export default Skill;
+
+export default Skills;

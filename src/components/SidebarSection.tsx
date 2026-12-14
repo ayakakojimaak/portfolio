@@ -2,7 +2,7 @@
 
 import type React from "react";
 import { useEffect, useState, useRef } from "react";
-import type { Section } from "@/app/page";
+import type { Section } from "@/config/sections";
 import styles from "./Sidebar.module.scss";
 
 interface SidebarProps {
