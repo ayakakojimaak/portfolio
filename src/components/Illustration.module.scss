@@ -1,0 +1,27 @@
+@use "../styles/partials/variables" as variables;
+
+.illustration {
+  position: absolute;
+  left: 10%;
+  top: -1px;
+  z-index: -1;
+}
+
+.line {
+  fill: none;
+  stroke: var(--text-color);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1px;
+}
+
+@media (max-width: #{variables.$breakpoint-sm}) {
+  .illustration {
+    left: 0;
+    top: 3rem;
+  }
+
+  .line {
+    stroke-width: 2px;
+  }
+}

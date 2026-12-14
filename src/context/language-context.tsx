@@ -18,6 +18,8 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
     // ローカルストレージから言語設定を読み込む
     const savedLanguage = localStorage.getItem("language") as Language;
     if (savedLanguage) {
+      // TODO(stage 3): replace with cookie/route-based language to avoid this post-hydration update
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setLanguage(savedLanguage);
       document.documentElement.lang = savedLanguage;
     }

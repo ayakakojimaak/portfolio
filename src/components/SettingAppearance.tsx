@@ -1,20 +1,18 @@
 "use client";
 
-import React, { useEffect, useState } from "react";
+import React, { useSyncExternalStore } from "react";
 import { Sun, Moon, Globe } from "lucide-react";
 import { useLanguage } from "@/context/language-context";
 import { useTheme } from "next-themes";
 import styles from "./SettingAppearance.module.scss";
 
+const subscribe = () => () => {};
+
 const SettingAppearance: React.FC = () => {
-  const [mounted, setMounted] = useState(false);
+  // false on the server and during hydration, true afterwards (no setState-in-effect)
+  const mounted = useSyncExternalStore(subscribe, () => true, () => false);
   const { language, setLanguage } = useLanguage();
   const { theme, setTheme } = useTheme();
-
-  // ハイドレーション後にマウント
-  useEffect(() => {
-    setMounted(true);
-  }, []);
 
   const toggleTheme = () => {
     setTheme(theme === "light" ? "dark" : "light");
