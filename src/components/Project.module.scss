@@ -192,20 +192,13 @@
 }
 
 // --- カルーセル ---
+// Carousel vs. stacked layout is chosen in Project.tsx (useMediaQuery), only one is rendered.
 .carouselWrapper {
   display: block;
-
-  @media (max-width: variables.$breakpoint-xl) {
-    display: none;
-  }
 }
 
 .verticalImageContainer {
-  display: none;
-
-  @media (max-width: variables.$breakpoint-xl) {
-    display: block;
-  }
+  display: block;
 }
 
 .carouselMain {
