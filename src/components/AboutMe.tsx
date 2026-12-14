@@ -10,17 +10,13 @@ const AboutMe: React.FC = () => {
 
   return (
     <section className="section" id="about-me">
-      <div className="row">
-        <div className="col-12">
-          <h2 className="section-title">
-            <span className="section-number">01</span>
-            <span>About Me</span>
-          </h2>
-        </div>
-      </div>
+      <h2 className="section-title">
+        <span className="section-number">01</span>
+        <span>About Me</span>
+      </h2>
 
-      <div className={`row ${styles.profileSection}`}>
-        <div className="col-12 col-md-4 col-lg-3">
+      <div className={styles.profileSection}>
+        <div className={styles.profileImageCol}>
           <div className={styles.imageWrapper}>
             <Image
               src="/assets/images/headshot.jpg"
@@ -31,7 +27,7 @@ const AboutMe: React.FC = () => {
             />
           </div>
         </div>
-        <div className="col-12 col-md-8 col-lg-9 d-flex flex-column justify-content-between">
+        <div className={styles.profileInfoCol}>
           <div>
             <h3 className={styles.name}>{t.summary.title}</h3>
             <div className={styles.role}>{t.summary.role}</div>
@@ -51,18 +47,12 @@ const AboutMe: React.FC = () => {
         </div>
       </div>
 
-      <div className="row">
-        <div className="col-12">
-          {t.about.subtitle && (
-            <h4 className={styles.subtitle} dangerouslySetInnerHTML={{ __html: t.about.subtitle }}></h4>
-          )}
-        </div>
-        <div className="col-md-12">
-          <p
-            className={styles.description}
-            dangerouslySetInnerHTML={{ __html: t.about.description.replace(/\n/g, "<br />") }}></p>
-        </div>
-      </div>
+      {t.about.subtitle && (
+        <h4 className={styles.subtitle} dangerouslySetInnerHTML={{ __html: t.about.subtitle }}></h4>
+      )}
+      <p
+        className={styles.description}
+        dangerouslySetInnerHTML={{ __html: t.about.description.replace(/\n/g, "<br />") }}></p>
     </section>
   );
 };

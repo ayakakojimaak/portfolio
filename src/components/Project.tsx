@@ -49,24 +49,22 @@ const Project: React.FC = () => {
         <span>Projects</span>
       </h2>
 
-      <div className={`row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 ${styles.projectGrid}`}>
+      <div className={styles.projectGrid}>
         {projects.map((project: Project) => (
-          <div key={project.id} className="col">
-            <div className={styles.projectCard} onClick={() => handleShow(project)}>
-              <Image
-                className={styles.cardImg}
-                src={project.images[0] || "/placeholder.svg"}
-                alt={project.title}
-                width={400}
-                height={220}
-              />
-              <div className={styles.cardBody}>
-                <h3 className={styles.cardTitle}>{project.title}</h3>
-                <div className={styles.cardCategory}>
-                  {project.category.map((cat) => (
-                    <span key={cat}>{cat}</span>
-                  ))}
-                </div>
+          <div key={project.id} className={styles.projectCard} onClick={() => handleShow(project)}>
+            <Image
+              className={styles.cardImg}
+              src={project.images[0] || "/placeholder.svg"}
+              alt={project.title}
+              width={400}
+              height={220}
+            />
+            <div className={styles.cardBody}>
+              <h3 className={styles.cardTitle}>{project.title}</h3>
+              <div className={styles.cardCategory}>
+                {project.category.map((cat) => (
+                  <span key={cat}>{cat}</span>
+                ))}
               </div>
             </div>
           </div>

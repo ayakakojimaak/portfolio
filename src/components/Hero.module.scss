@@ -54,6 +54,9 @@
 }
 
 .contact {
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
   animation: fadeUp 1s cubic-bezier(0.215, 0.61, 0.355, 1) 0.65s both;
   span {
     color: var(--primary-color);
