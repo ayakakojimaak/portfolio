@@ -275,19 +275,20 @@
   display: block;
 }
 
+// Modal carousel: every slide sits in the same box (SaaS project's image ratio, capped height)
 .carouselMain {
   position: relative;
   border-radius: 8px;
   overflow: hidden;
   margin-bottom: 1rem;
+  width: 100%;
+  aspect-ratio: 1600 / 1248;
+  max-height: min(520px, 60dvh);
+  background-color: var(--border-color);
 }
 
-// Modal: show the whole image without cropping
+// Whole image is shown without cropping (letterboxed inside the box)
 .carouselImage {
-  display: block;
-  width: 100%;
-  height: auto;
-  max-height: 70dvh;
   object-fit: contain;
 }
 

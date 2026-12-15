@@ -152,8 +152,8 @@ const Project: React.FC<ProjectProps> = ({ number, title, projects, labels }) =>
                         <Image
                           src={selectedProject.images[index] || "/placeholder.svg"}
                           alt={`${selectedProject.title} - ${index + 1}`}
-                          width={600}
-                          height={400}
+                          fill
+                          sizes="(max-width: 1200px) 90vw, 600px"
                           className={styles.carouselImage}
                         />
                         {selectedProject.images.length > 1 && (
