@@ -54,8 +54,8 @@ const Project: React.FC<ProjectProps> = ({ number, title, projects, labels }) =>
               className={styles.cardImg}
               src={project.images[0] || "/placeholder.svg"}
               alt={project.title}
-              width={400}
-              height={220}
+              width={640}
+              height={360}
             />
             <div className={styles.cardBody}>
               <h3 className={styles.cardTitle}>{project.title}</h3>
