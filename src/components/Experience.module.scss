@@ -71,6 +71,49 @@
   }
 }
 
+.reviews {
+  display: grid;
+  gap: 1rem;
+  margin-top: 1.25rem;
+  padding-left: 1rem;
+}
+
+.review {
+  margin: 0;
+  padding: 1rem 1.25rem;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+}
+
+.reviewProject {
+  font-family: variables.$font-family-text;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--medium-emphasis);
+}
+
+.stars {
+  margin: 0.25rem 0 0.5rem;
+  color: #f5a623;
+  letter-spacing: 0.1em;
+}
+
+.reviewText {
+  margin: 0;
+  font-family: variables.$font-family-text;
+  font-size: 0.95rem;
+  line-height: 1.7;
+  color: var(--text-color);
+
+  p {
+    margin: 0 0 0.75rem;
+
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
 // レスポンシブ対応
 @media (max-width: variables.$breakpoint-md) {
   .company {

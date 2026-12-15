@@ -163,6 +163,23 @@ export const translations = {
           "Developed and improved an operator dashboard built on Twitch Extensions, handling UI design and front-end development with React, Next.js, and Material UI.",
           "Created a logo, key visual, banners, and business cards for an online language-education service in Australia.",
         ],
+        reviews: [
+          {
+            project: "Web Service UI Designer & Frontend Developer",
+            rating: 5,
+            text: "Ayaka is simply the best. She’s taken a complicated concept I had for a website and is bringing it to life with her exceptional creativity and multiple design/development/coding/research/curiosity/basically-everything-you-could-ever-ask-for skills. She is a pleasure to work with and I hope to work with her for a very long time. If you are lucky enough to encounter her, do not hesitate to hire. Highest possible recommendation.",
+          },
+          {
+            project: "Graphic designer needed to design logos, banners ( + general UI & posters in the future)",
+            rating: 5,
+            text: "Working with Ayaka-san has been nothing short of awesome. In my case, for graphic design, Ayaka managed to understand my companies intentions and understand my wishes for design elements impressively well. Communication was also very clear and enjoyable. Can't recommend her enough.",
+          },
+          {
+            project: "Talented NextJS Developer / Web Designer Needed",
+            rating: 5,
+            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\n\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
+          },
+        ],
       },
       {
         id: 1,
@@ -366,7 +383,7 @@ export const translations = {
     experiences: [
       {
         id: 5,
-        title: "フロントエンドエンジニア & デザイナー",
+        title: "Front-End Developer & Designer",
         company: "フリーランス",
         period: "2024年12月 - 現在",
         details: [
@@ -374,6 +391,23 @@ export const translations = {
           "米国企業向けに、カードコレクター向けのコレクション管理・ソーシャルメディアを新規開発。Figmaでワイヤーフレームと画面デザインを作成し、Next.jsとTailwind CSS、外部APIを使用し実装。",
           "Twitch Extensionを使用した運営者向けダッシュボードの開発と改修。UIデザインとフロントエンド開発をReact、Next.js、Material UIで担当。",
           "オーストラリアのオンライン語学教育サービス向けに、ロゴ、キービジュアル、バナー、名刺を制作。",
+        ],
+        reviews: [
+          {
+            project: "Web Service UI Designer & Frontend Developer",
+            rating: 5,
+            text: "Ayaka is simply the best. She’s taken a complicated concept I had for a website and is bringing it to life with her exceptional creativity and multiple design/development/coding/research/curiosity/basically-everything-you-could-ever-ask-for skills. She is a pleasure to work with and I hope to work with her for a very long time. If you are lucky enough to encounter her, do not hesitate to hire. Highest possible recommendation.",
+          },
+          {
+            project: "Graphic designer needed to design logos, banners ( + general UI & posters in the future)",
+            rating: 5,
+            text: "Working with Ayaka-san has been nothing short of awesome. In my case, for graphic design, Ayaka managed to understand my companies intentions and understand my wishes for design elements impressively well. Communication was also very clear and enjoyable. Can't recommend her enough.",
+          },
+          {
+            project: "Talented NextJS Developer / Web Designer Needed",
+            rating: 5,
+            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\n\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
+          },
         ],
       },
       {
@@ -445,4 +479,27 @@ export interface ProjectItem {
   links?: { label: string; url: string }[];
 }
 
-export type Dictionary = Omit<(typeof translations)["en"], "projects"> & { projects: ProjectItem[] };
+export interface ReviewItem {
+  /** Title of the job post the client wrote the review for */
+  project: string;
+  /** 1-5 */
+  rating: number;
+  /** Paragraphs separated by a blank line */
+  text: string;
+}
+
+export interface ExperienceItem {
+  id: number;
+  title: string;
+  company: string;
+  period: string;
+  details: string[];
+  images?: string[];
+  /** Client reviews, shown under the details */
+  reviews?: ReviewItem[];
+}
+
+export type Dictionary = Omit<(typeof translations)["en"], "projects" | "experiences"> & {
+  projects: ProjectItem[];
+  experiences: ExperienceItem[];
+};

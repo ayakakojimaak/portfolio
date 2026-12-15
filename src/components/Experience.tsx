@@ -60,6 +60,24 @@ const Experience: React.FC<ExperienceProps> = ({ number, title, experiences }) =
               <li key={index}>{detail}</li>
             ))}
           </ul>
+          {exp.reviews && exp.reviews.length > 0 && (
+            <div className={styles.reviews}>
+              {exp.reviews.map((review) => (
+                <figure key={review.project} className={styles.review}>
+                  <figcaption className={styles.reviewProject}>{review.project}</figcaption>
+                  <div className={styles.stars} role="img" aria-label={`${review.rating} / 5`}>
+                    {"★".repeat(review.rating)}
+                    {"☆".repeat(5 - review.rating)}
+                  </div>
+                  <blockquote className={styles.reviewText}>
+                    {review.text.split("\n\n").map((paragraph, i) => (
+                      <p key={i}>{paragraph}</p>
+                    ))}
+                  </blockquote>
+                </figure>
+              ))}
+            </div>
+          )}
         </div>
       ))}
     </section>
