@@ -10,33 +10,33 @@ export const translations = {
       next: "Next",
     },
     meta: {
-      title: "Ayaka Kojima | Front-End Developer & UI Designer",
+      title: "Ayaka Kojima | Front-End Developer & Designer",
       description:
-        "This is the portfolio website of Ayaka Kojima, a front-end developer and UI designer with 4+ years of experience. Showcasing selected works that blend clean code with thoughtful design.",
+        "This is the portfolio website of Ayaka Kojima, a front-end developer and designer with 6 years of front-end experience. Showcasing selected works that blend clean code with thoughtful design.",
     },
     sections: { "about-me": "About Me", projects: "Projects", skills: "Skills", experience: "Experience" },
     skills: [
-      { category: "Coding Languages", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
+      { category: "Coding languages", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
       { category: "Frameworks", items: ["React.js", "Next.js"] },
       { category: "Libraries", items: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"] },
-      { category: "Design", items: ["Figma", "Framer", "Webflow", "Canva", "Adobe Illustrator", "Adobe Photoshop"] },
+      { category: "Design", items: ["Figma", "Adobe Illustrator", "Adobe Photoshop"] },
       { category: "CMS", items: ["microCMS", "WordPress"] },
       { category: "Version Control Tools", items: ["GitHub"] },
     ],
     hero: {
       title: "Hello, I'm Ayaka Kojima",
       role1: "FRONT-END DEVELOPER",
-      role2: "UI DESIGNER",
+      role2: "DESIGNER",
       description:
-        "As a Front-End Developer with over 4 years of experience and a background as a graphic designer for 4+ years, I combine technical expertise with a strong design sensibility to create user-friendly and visually engaging digital experiences.",
+        "As a Front-End Developer with 6 years of experience and a background as a graphic designer for 4+ years, I combine technical expertise with a strong design sensibility to create user-friendly and visually engaging digital experiences.",
       contact: "LinkedIn",
       link: "https://www.linkedin.com/in/ayaka-kojima/",
     },
     summary: {
       title: "Ayaka Kojima",
-      role: "Front-end Developer & UI Designer",
+      role: "Front-end Developer & Designer",
       experience: [
-        "4+ years as a Designer & 4+ years as a Front-End Developer",
+        "6 years as a Front-End Developer & 4+ years as a Designer",
         "From design to development, providing end-to-end solutions",
         "React.js, Next.js, TypeScript, Figma",
       ],
@@ -47,7 +47,7 @@ export const translations = {
       subtitle:
         "Looking for a Front-End Developer with design knowledge?<br /> Let&apos;s create something great together!",
       description:
-        "Hi there 👋<br />I'm Ayaka Kojima. I have 8 years of experience as a Front-End Developer and UI Designer. I combine beauty and function to create digital products. My expertise also helps design and development teams work together, which leads to strong and successful results.<br /><br />When I’m not coding, I love exploring new design ideas, experimenting with new tools and technologies, and finding creative ways to improve how users interact.<br /><br />Outside of work, I enjoy sketching, watching movies, and practicing martial arts like MMA and Brazilian Jiu-Jitsu.<br />And of course, I love spending time with my cat 🐱 <br />He is the perfect coding partner!",
+        "Hi there 👋<br />I'm Ayaka Kojima. I have 6 years of experience as a Front-End Developer and over 4 years as a Designer. I combine beauty and function to create digital products. My expertise also helps design and development teams work together, which leads to strong and successful results.<br /><br />When I’m not coding, I love exploring new design ideas, experimenting with new tools and technologies, and finding creative ways to improve how users interact.<br /><br />Outside of work, I enjoy sketching, watching movies, and practicing martial arts like MMA and Brazilian Jiu-Jitsu.<br />And of course, I love spending time with my cat 🐱 <br />He is the perfect coding partner!",
     },
     projects: [
       {
@@ -143,15 +143,27 @@ export const translations = {
     ],
     experiences: [
       {
+        id: 5,
+        title: "Freelance Front-End Developer & Designer",
+        company: "Freelance",
+        period: "December 2024 - Present",
+        details: [
+          "Provided end-to-end services, from design to front-end development, for overseas clients (U.S. and Australia).",
+          "Built a new collection management and social media platform for card collectors for a U.S. company. Created wireframes and screen designs in Figma, and implemented it with Next.js, Tailwind CSS, and external APIs.",
+          "Developed and improved an operator dashboard built on Twitch Extensions, handling UI design and front-end development with React, Next.js, and Material UI.",
+          "Created a logo, key visual, banners, and business cards for an online language-education service in Australia.",
+        ],
+      },
+      {
         id: 1,
         title: "Frontend Developer",
         company: "Yoom Inc.",
         period: "February 2023 - June 2024",
         details: [
           "Designed and implemented key features for Yoom’s SaaS platform using React and TypeScript, increasing user onboarding rates by 33%.",
-          "Implemented a mention feature in the comment system, improving user convenience and boosting premium plan registration rates by 4%.",
+          "Implemented a mention feature in the comment system, improving user convenience and raising the paid-plan conversion rate from 15% to 19%.",
           "Proposed and designed UI improvements using Figma, enhancing stakeholder collaboration and user experience.",
-          "Refactored code to eliminate redundancy, reducing development time for new features by 60%.",
+          "Refactored code to eliminate redundancy, reducing the effort required for modifications by 60%.",
           "Developed and maintained E2E tests, ensuring stability and reducing post-release bugs by 20%.",
         ],
         images: ["/images/yoom1.png", "/images/yoom2.png", "/images/yoom3.png"],
@@ -163,7 +175,7 @@ export const translations = {
         period: "February 2020 - January 2023",
         details: [
           "Designed and implemented reusable React components, boosting development efficiency across multiple projects.",
-          "Led the development and launch of a yoga brand e-commerce site using WordPress, delivered on schedule.",
+          "As project leader, developed and launched a yoga brand site using WordPress, delivered on schedule.",
           "Ensured visual consistency in UI designs by collaborating with stakeholders using Figma.",
           "Optimized SEO strategies and improved web performance, resulting in a 20% increase in organic traffic.",
           "Created comprehensive documentation to facilitate knowledge sharing and mentored junior developers to enhance their technical skills.",
@@ -174,9 +186,9 @@ export const translations = {
         id: 3,
         title: "Graphic Designer & UI Designer",
         company: "Toikatsu LLC",
-        period: "October 2018 - January 2020",
+        period: "November 2018 - January 2020",
         details: [
-          "Designed and developed a user-friendly mobile gym management app interface, incorporating features like weight tracking and instructor reviews, resulting in increased member engagement among a 15,000-strong user base.",
+          "Designed the UI of a user-friendly mobile gym management app with weight tracking and instructor review features, proposing a design aimed at energizing the community at the scale of 15,000 gym members.",
           "Created packaging designs for a women-focused protein brand, now sold in over 40 stores nationwide.",
         ],
       },
@@ -184,9 +196,9 @@ export const translations = {
         id: 4,
         title: "Graphic Designer",
         company: "KOYAMA Inc.",
-        period: "April 2016 - September 2018",
+        period: "April 2016 - October 2018",
         details: [
-          "Produced branding and signage solutions for educational and healthcare facilities, ensuring alignment with client requirements through consistent collaboration.",
+          "Proposed signage and graphic designs for kindergartens, hospitals, and similar facilities, and created sign drawings.",
         ],
       },
     ],
