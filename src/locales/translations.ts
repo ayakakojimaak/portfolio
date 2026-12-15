@@ -202,23 +202,23 @@ export const translations = {
       next: "次へ",
     },
     meta: {
-      title: "Ayaka Kojima | フロントエンドエンジニア & UIデザイナー",
+      title: "Ayaka Kojima | フロントエンドエンジニア & デザイナー",
       description:
-        "フロントエンドエンジニア／UIデザイナー Ayaka Kojima のポートフォリオサイト。デザインとコードの両面から、使いやすく魅力的なUIを実装してきた制作実績を紹介しています。",
+        "フロントエンドエンジニア／デザイナー Ayaka Kojima のポートフォリオサイト。デザインとコードの両面から、使いやすく魅力的なUIを実装してきた制作実績を紹介しています。",
     },
     sections: { "about-me": "自己紹介", projects: "プロジェクト", skills: "スキル", experience: "職務経歴" },
     skills: [
-      { category: "プログラミング言語", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
-      { category: "フレームワーク", items: ["React.js", "Next.js"] },
-      { category: "ライブラリ", items: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"] },
-      { category: "デザイン", items: ["Figma", "Framer", "Webflow", "Canva", "Adobe Illustrator", "Adobe Photoshop"] },
+      { category: "Coding languages", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
+      { category: "Frameworks", items: ["React.js", "Next.js"] },
+      { category: "Libraries", items: ["Material UI", "Bootstrap", "Tailwind CSS", "Styled-Components"] },
+      { category: "Design", items: ["Figma", "Adobe Illustrator", "Adobe Photoshop"] },
       { category: "CMS", items: ["microCMS", "WordPress"] },
-      { category: "バージョン管理", items: ["GitHub"] },
+      { category: "Version Control Tools", items: ["GitHub"] },
     ],
     hero: {
       title: "Hello, I'm Ayaka Kojima",
       role1: "FRONT-END DEVELOPER",
-      role2: "UI DESIGNER",
+      role2: "DESIGNER",
       description:
         "フロントエンド開発とデザインの両面に強みを持つフロントエンドエンジニアです。デザイナーとしての経験を活かし、ReactやTypeScriptを用いて直感的で使いやすいUIを提案・実装してきました。技術とデザインの両方を深く理解し、実用的で魅力的なプロダクトを構築することで、プロジェクトの成功に貢献します。",
       contact: "Wantedly",
@@ -226,9 +226,9 @@ export const translations = {
     },
     summary: {
       title: "Ayaka Kojima",
-      role: "フロントエンドエンジニア & UIデザイナー",
+      role: "フロントエンドエンジニア & デザイナー",
       experience: [
-        "フロントエンドエンジニア、デザイナーとしてそれぞれ4年以上の実務経験",
+        "フロントエンドエンジニアとして6年、デザイナーとして4年以上の実務経験",
         "デザイナーとしての経験を活かし、直感的で使いやすいUIを提案・実装",
         "React.js, Next.js, TypeScript, Figma",
       ],
@@ -238,7 +238,7 @@ export const translations = {
     about: {
       subtitle: "",
       description:
-        "はじめまして。小島彩加と申します。私はデザイナーとしての経験を活かし、フロントエンドエンジニアとして働いています。今までReactやTypeScriptを用いて直感的で使いやすいUIを提案・実装してきました。特にレスポンシブデザインやモジュール化されたコードの実装に注力し、メンテナンス性や拡張性の高い開発を実現しています。</br></br>将来的には、デザインと技術の橋渡し役としてプロダクトの価値を高めるだけでなく、フロントエンドエンジニアとして最新技術を取り入れ、高品質でパフォーマンスの高いアプリケーションを開発する力をさらに伸ばしていきたいです。</br></br>趣味は格闘技やボルダリング、洋画鑑賞、ネコと遊ぶことです🐱",
+        "はじめまして。小島彩加と申します。私はデザイナーとしての経験を活かし、フロントエンドエンジニアとして働いています。今までReactやTypeScriptを用いて直感的で使いやすいUIを提案・実装してきました。特にレスポンシブデザインやモジュール化されたコードの実装に注力し、メンテナンス性や拡張性の高い開発を実現しています。<br /><br />デザインと技術の橋渡し役としてプロダクトの価値を高めるだけでなく、高品質でパフォーマンスの高いアプリケーションを開発します。<br /><br />趣味は格闘技、洋画鑑賞、ネコと遊ぶことです🐱",
     },
     projects: [
       {
@@ -334,15 +334,27 @@ export const translations = {
     ],
     experiences: [
       {
+        id: 5,
+        title: "フリーランス フロントエンドエンジニア & デザイナー",
+        company: "フリーランス",
+        period: "2024年12月 - 現在",
+        details: [
+          "海外クライアント（米国・オーストラリア）向けに、デザインからフロントエンドまでを提供。",
+          "米国企業向けに、カードコレクター向けのコレクション管理・ソーシャルメディアを新規開発。Figmaでワイヤーフレームと画面デザインを作成し、Next.jsとTailwind CSS、外部APIを使用し実装。",
+          "Twitch Extensionを使用した運営者向けダッシュボードの開発と改修。UIデザインとフロントエンド開発をReact、Next.js、Material UIで担当。",
+          "オーストラリアのオンライン語学教育サービス向けに、ロゴ、キービジュアル、バナー、名刺を制作。",
+        ],
+      },
+      {
         id: 1,
         title: "フロントエンドエンジニア",
         company: "Yoom株式会社",
         period: "2023年2月 - 2024年6月",
         details: [
           "ReactとTypeScriptを使用してYoomのSaaSプラットフォームの主要機能を設計・実装し、ユーザーオンボーディング率を33%向上。",
-          "コメントシステムにメンション機能を導入し、ユーザーの利便性を向上させ、プレミアムプラン登録率を4%向上。",
+          "コメントシステムにメンション機能を導入し、ユーザーの利便性を向上させ、有料会員へのコンバージョン率が15%から19%に向上。",
           "Figmaを活用してUI改善を提案・設計し、ステークホルダーとのコラボレーションとユーザー体験を向上。",
-          "コードのリファクタリングを実施し、冗長性を排除することで、新機能の開発時間を60%削減。",
+          "コードのリファクタリングを実施し、冗長性を排除することで、改修工数を60%削減。",
           "E2Eテストの開発・保守を行い、安定性を確保し、リリース後のバグを20%削減。",
         ],
         images: ["/images/yoom1.png", "/images/yoom2.png", "/images/yoom3.png"],
@@ -350,11 +362,11 @@ export const translations = {
       {
         id: 2,
         title: "フロントエンドエンジニア",
-        company: "Leverage株式会社",
+        company: "株式会社レバレッジ",
         period: "2020年2月 - 2023年1月",
         details: [
           "再利用可能なReactコンポーネントを設計・実装し、複数のプロジェクトでの開発効率を向上。",
-          "ヨガブランドのECサイトをWordPressで開発・公開し、納期通りにリリース。",
+          "プロジェクトリーダーとして、ヨガブランドのサイトをWordPressで開発・公開し、納期通りにリリース。",
           "Figmaを活用してステークホルダーと連携し、UIデザインの一貫性を確保。",
           "SEO戦略を最適化し、Webパフォーマンスを改善することで、オーガニックトラフィックを20%増加。",
           "包括的なドキュメントを作成し、知識共有を促進するとともに、ジュニアエンジニアの指導を実施。",
@@ -364,20 +376,20 @@ export const translations = {
       {
         id: 3,
         title: "グラフィックデザイナー & UIデザイナー",
-        company: "Toikatsu合同会社",
-        period: "2018年10月 - 2020年1月",
+        company: "トイカツ合同会社",
+        period: "2018年11月 - 2020年1月",
         details: [
-          "直感的なモバイルジム管理アプリのUIを設計・開発し、体重管理やインストラクターレビュー機能を搭載。15,000人のユーザーのエンゲージメントを向上。",
+          "直感的なモバイルジム管理アプリのUIデザインを担当。体重管理やインストラクターレビュー機能を搭載。15,000人規模のジム向けに、コミュニティの活性化を目指したデザインを提案。",
           "女性向けプロテインブランドのパッケージデザインを制作し、全国40店舗以上で販売。",
         ],
       },
       {
         id: 4,
         title: "グラフィックデザイナー",
-        company: "KOYAMA株式会社",
-        period: "2016年4月 - 2018年9月",
+        company: "株式会社KOYAMA",
+        period: "2016年4月 - 2018年10月",
         details: [
-          "教育機関や医療施設向けのブランディングおよびサインデザインを制作し、クライアントの要望に沿ったデザインを実現。",
+          "幼稚園、病院等のサインやグラフィックデザインの提案、サイン図面の作成。",
         ],
       },
     ],
