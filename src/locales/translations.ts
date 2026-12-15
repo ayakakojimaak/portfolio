@@ -150,19 +150,6 @@ export const translations = {
           "Designed with usability in mind, making the package easy to open",
         ],
       },
-      {
-        id: 6,
-        title: "Menu Design for Luxurious Dining Experiences",
-        tech: ["Canva", "Photoshop"],
-        images: ["/assets/images/project/menu-01.webp", "/assets/images/project/menu-02.webp"],
-        summary:
-          "I designed a sleek and modern menu for a high-end bar and dining establishment.",
-        highlights: [
-          "Utilizing Canva empowered the client’s team to handle future updates on their own",
-          "Enhanced the layout using Canva’s grouping feature for effortless text and element adjustments",
-          "Provided clear guidelines to maintain consistency in future updates",
-        ],
-      },
     ],
     experiences: [
       {
@@ -373,19 +360,6 @@ export const translations = {
           "ブランドのアイデンティティを反映した洗練されたパッケージデザイン",
           "目を引くビジュアルで市場競争力を向上",
           "パッケージのユーザビリティを考慮し、開封しやすいデザインを設計",
-        ],
-      },
-      {
-        id: 6,
-        title: "高級レストラン向けメニューデザイン",
-        tech: ["Canva", "Photoshop"],
-        images: ["/assets/images/project/menu-01.webp", "/assets/images/project/menu-02.webp"],
-        summary:
-          "高級バー＆ダイニングのための洗練されたモダンなメニューをデザインしました。",
-        highlights: [
-          "Canvaを活用し、クライアントが自分でメニュー更新できる仕組みを導入",
-          "Canvaのグループ化機能を活用し、テキストや要素の調整をスムーズに",
-          "一貫性を保つためのガイドラインを提供し、将来的な更新の容易さを確保",
         ],
       },
     ],
