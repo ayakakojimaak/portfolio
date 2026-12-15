@@ -68,7 +68,14 @@
 
 @media (max-width: variables.$breakpoint-md) {
   .content {
-    margin: 0 2rem;
+    // Fill the screen width (no max-width / centering offset); the gutter is padding
+    left: 0;
+    right: 0;
+    width: auto;
+    max-width: none;
+    margin: 0;
+    padding: 0 2rem;
+    transform: translateY(-50%);
 
     .title {
       font-size: 3rem;
@@ -79,21 +86,21 @@
     }
 
     .description {
-      max-width: 360px;
+      max-width: 480px;
     }
   }
 }
 
 @media (max-width: variables.$breakpoint-sm) {
   .content {
-    margin: 0 1.5rem;
+    padding: 0 1.5rem;
 
     .title {
       font-size: 2.5rem;
     }
 
     .description {
-      max-width: 320px;
+      max-width: none;
     }
   }
 }
