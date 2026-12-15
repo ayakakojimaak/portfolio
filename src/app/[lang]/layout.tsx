@@ -38,6 +38,13 @@ export async function generateMetadata({ params }: Pick<LayoutProps, "params">):
     metadataBase: new URL(siteUrl),
     title,
     description,
+    icons: {
+      icon: [
+        { url: "/icon.svg", type: "image/svg+xml" },
+        { url: "/favicon.ico", sizes: "any" },
+      ],
+      apple: "/apple-icon.png",
+    },
     alternates: {
       canonical: `/${lang}`,
       languages: { en: "/en", ja: "/ja", "x-default": "/en" },
