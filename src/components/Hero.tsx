@@ -22,7 +22,7 @@ const Hero: React.FC = () => {
         </h2>
         <p className={styles.description}>{t.hero.description}</p>
         <Link
-          className={`${styles.contact} d-flex align-items-center gap-1`}
+          className={styles.contact}
           href={t.hero.link}
           target="_blank"
           rel="noopener noreferrer">

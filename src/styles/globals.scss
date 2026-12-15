@@ -1,35 +1,26 @@
-@import "bootstrap/scss/functions";
-@import "bootstrap/scss/variables";
-@import "bootstrap/scss/variables-dark";
-@import "bootstrap/scss/maps";
-@import "bootstrap/scss/mixins";
-@import "bootstrap/scss/utilities";
-@import "bootstrap/scss/grid";
-@import "bootstrap/scss/utilities/api";
-@import "./partials/reset";
-@import "./partials/variables";
-@import "./partials/modal";
+@use "./partials/variables" as v;
+@use "./partials/reset";
 
 :root {
-  --primary-color: #{$primary-color-light};
-  --low-emphasis: #{$low-emphasis-light};
-  --medium-emphasis: #{$medium-emphasis-light};
-  --background-color: #{$background-color-light};
-  --text-color: #{$text-color-light};
-  --border-color: #{$border-color-light};
+  --primary-color: #{v.$primary-color-light};
+  --low-emphasis: #{v.$low-emphasis-light};
+  --medium-emphasis: #{v.$medium-emphasis-light};
+  --background-color: #{v.$background-color-light};
+  --text-color: #{v.$text-color-light};
+  --border-color: #{v.$border-color-light};
 }
 
 html.dark {
-  --primary-color: #{$primary-color-dark};
-  --low-emphasis: #{$low-emphasis-dark};
-  --medium-emphasis: #{$medium-emphasis-dark};
-  --background-color: #{$background-color-dark};
-  --text-color: #{$text-color-dark};
-  --border-color: #{$border-color-dark};
+  --primary-color: #{v.$primary-color-dark};
+  --low-emphasis: #{v.$low-emphasis-dark};
+  --medium-emphasis: #{v.$medium-emphasis-dark};
+  --background-color: #{v.$background-color-dark};
+  --text-color: #{v.$text-color-dark};
+  --border-color: #{v.$border-color-dark};
 }
 
 body {
-  font-family: $font-family-text;
+  font-family: v.$font-family-text;
   color: var(--text-color);
   margin: 0;
   padding: 0;
@@ -44,7 +35,7 @@ h3,
 h4,
 h5,
 h6 {
-  font-family: $font-family-title;
+  font-family: v.$font-family-title;
   color: var(--text-color);
 }
 
@@ -77,34 +68,6 @@ html:lang(ja) {
   }
 }
 
-// --start temp
-.cls-1 {
-  fill: none;
-  stroke: var(--text-color);
-  stroke-linecap: round;
-  stroke-linejoin: round;
-  stroke-width: 1px;
-}
-
-#illustration {
-  position: absolute;
-  left: 10%;
-  top: -1px;
-  z-index: -1;
-}
-
-@media (max-width: #{$breakpoint-sm}) {
-  .cls-1 {
-    stroke-width: 2px;
-  }
-  #illustration {
-    position: absolute;
-    left: 0;
-    top: 3rem;
-  }
-}
-
-//--end tem
 // 共通セクションスタイル
 .section {
   padding: 3rem 0;
@@ -125,7 +88,7 @@ html:lang(ja) {
 }
 
 // レスポンシブ対応
-@media (max-width: #{$breakpoint-md}) {
+@media (max-width: #{v.$breakpoint-md}) {
   .section {
     padding: 4rem 0;
   }
@@ -136,7 +99,7 @@ html:lang(ja) {
   }
 }
 
-@media (max-width: #{$breakpoint-sm}) {
+@media (max-width: #{v.$breakpoint-sm}) {
   .section {
     padding: 3rem 0;
   }

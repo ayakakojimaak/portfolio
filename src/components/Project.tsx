@@ -4,6 +4,7 @@ import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import styles from "./Project.module.scss";
 import { useTranslation } from "@/components/hooks/useTranslation";
+import { useMediaQuery } from "@/components/hooks/useMediaQuery";
 
 interface Project {
   id: number;
@@ -19,6 +20,8 @@ const Project: React.FC = () => {
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
   const [index, setIndex] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
+  // Matches the max-width breakpoint in Project.module.scss: below it, images are stacked instead of a carousel
+  const isStacked = useMediaQuery("(max-width: 1200px)");
 
   const handleShow = (project: Project) => {
     setSelectedProject(project);
@@ -49,24 +52,22 @@ const Project: React.FC = () => {
         <span>Projects</span>
       </h2>
 
-      <div className={`row row-cols-1 row-cols-sm-2 row-cols-md-3 g-4 ${styles.projectGrid}`}>
+      <div className={styles.projectGrid}>
         {projects.map((project: Project) => (
-          <div key={project.id} className="col">
-            <div className={styles.projectCard} onClick={() => handleShow(project)}>
-              <Image
-                className={styles.cardImg}
-                src={project.images[0] || "/placeholder.svg"}
-                alt={project.title}
-                width={400}
-                height={220}
-              />
-              <div className={styles.cardBody}>
-                <h3 className={styles.cardTitle}>{project.title}</h3>
-                <div className={styles.cardCategory}>
-                  {project.category.map((cat) => (
-                    <span key={cat}>{cat}</span>
-                  ))}
-                </div>
+          <div key={project.id} className={styles.projectCard} onClick={() => handleShow(project)}>
+            <Image
+              className={styles.cardImg}
+              src={project.images[0] || "/placeholder.svg"}
+              alt={project.title}
+              width={400}
+              height={220}
+            />
+            <div className={styles.cardBody}>
+              <h3 className={styles.cardTitle}>{project.title}</h3>
+              <div className={styles.cardCategory}>
+                {project.category.map((cat) => (
+                  <span key={cat}>{cat}</span>
+                ))}
               </div>
             </div>
           </div>
@@ -97,54 +98,58 @@ const Project: React.FC = () => {
 
               {selectedProject?.images && (
                 <div className={styles.projectImages}>
-                  <div className={styles.carouselWrapper}>
-                    <div className={styles.carouselMain}>
-                      <Image
-                        src={selectedProject.images[index] || "/placeholder.svg"}
-                        alt={`${selectedProject.title} - ${index + 1}`}
-                        width={600}
-                        height={400}
-                        className={styles.carouselImage}
-                      />
-                      {selectedProject.images.length > 1 && (
-                        <>
-                          <button className={`${styles.carouselBtn} ${styles.carouselPrev}`} onClick={handlePrev} aria-label="Previous">
-                            <ChevronLeft size={20} />
-                          </button>
-                          <button className={`${styles.carouselBtn} ${styles.carouselNext}`} onClick={handleNext} aria-label="Next">
-                            <ChevronRight size={20} />
-                          </button>
-                        </>
-                      )}
-                    </div>
-                    {selectedProject.images.length > 1 && (
-                      <div className={styles.thumbnailContainer}>
-                        {selectedProject.images.map((image, idx) => (
-                          <div
-                            key={idx}
-                            onClick={() => setIndex(idx)}
-                            className={`${styles.thumbnail} ${idx === index ? styles.active : ""}`}
-                          >
-                            <Image src={image} alt={`img ${idx + 1}`} width={60} height={40} />
-                          </div>
-                        ))}
-                      </div>
-                    )}
-                  </div>
-
-                  <div className={styles.verticalImageContainer}>
-                    {selectedProject.images.map((image, idx) => (
-                      <div key={idx} className={styles.verticalImage}>
+                  {!isStacked && (
+                    <div className={styles.carouselWrapper}>
+                      <div className={styles.carouselMain}>
                         <Image
-                          src={image}
-                          alt={`${selectedProject.title} - ${idx + 1}`}
+                          src={selectedProject.images[index] || "/placeholder.svg"}
+                          alt={`${selectedProject.title} - ${index + 1}`}
                           width={600}
                           height={400}
-                          style={{ width: "100%", height: "auto" }}
+                          className={styles.carouselImage}
                         />
+                        {selectedProject.images.length > 1 && (
+                          <>
+                            <button className={`${styles.carouselBtn} ${styles.carouselPrev}`} onClick={handlePrev} aria-label="Previous">
+                              <ChevronLeft size={20} />
+                            </button>
+                            <button className={`${styles.carouselBtn} ${styles.carouselNext}`} onClick={handleNext} aria-label="Next">
+                              <ChevronRight size={20} />
+                            </button>
+                          </>
+                        )}
                       </div>
-                    ))}
-                  </div>
+                      {selectedProject.images.length > 1 && (
+                        <div className={styles.thumbnailContainer}>
+                          {selectedProject.images.map((image, idx) => (
+                            <div
+                              key={idx}
+                              onClick={() => setIndex(idx)}
+                              className={`${styles.thumbnail} ${idx === index ? styles.active : ""}`}
+                            >
+                              <Image src={image} alt={`img ${idx + 1}`} width={60} height={40} />
+                            </div>
+                          ))}
+                        </div>
+                      )}
+                    </div>
+                  )}
+
+                  {isStacked && (
+                    <div className={styles.verticalImageContainer}>
+                      {selectedProject.images.map((image, idx) => (
+                        <div key={idx} className={styles.verticalImage}>
+                          <Image
+                            src={image}
+                            alt={`${selectedProject.title} - ${idx + 1}`}
+                            width={600}
+                            height={400}
+                            style={{ width: "100%", height: "auto" }}
+                          />
+                        </div>
+                      ))}
+                    </div>
+                  )}
                 </div>
               )}
             </div>
