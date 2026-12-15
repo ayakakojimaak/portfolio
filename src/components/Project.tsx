@@ -3,27 +3,26 @@ import React, { useState, useRef } from "react";
 import Image from "next/image";
 import { ChevronLeft, ChevronRight, X } from "lucide-react";
 import styles from "./Project.module.scss";
-import { useTranslation } from "@/components/hooks/useTranslation";
+import SectionTitle from "@/components/SectionTitle";
+import type { Dictionary } from "@/locales/translations";
 import { useMediaQuery } from "@/components/hooks/useMediaQuery";
 
-interface Project {
-  id: number;
+type ProjectItem = Dictionary["projects"][number];
+
+interface ProjectProps {
+  number: string;
   title: string;
-  category: string[];
-  images: string[];
-  description: string;
+  projects: Dictionary["projects"];
 }
 
-const Project: React.FC = () => {
-  const t = useTranslation();
-  const projects: Project[] = t.projects;
-  const [selectedProject, setSelectedProject] = useState<Project | null>(null);
+const Project: React.FC<ProjectProps> = ({ number, title, projects }) => {
+  const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(null);
   const [index, setIndex] = useState(0);
   const dialogRef = useRef<HTMLDialogElement>(null);
   // Matches the max-width breakpoint in Project.module.scss: below it, images are stacked instead of a carousel
   const isStacked = useMediaQuery("(max-width: 1200px)");
 
-  const handleShow = (project: Project) => {
+  const handleShow = (project: ProjectItem) => {
     setSelectedProject(project);
     setIndex(0);
     dialogRef.current?.showModal();
@@ -47,13 +46,10 @@ const Project: React.FC = () => {
 
   return (
     <section className="section" id="projects">
-      <h2 className="section-title">
-        <span className="section-number">02</span>
-        <span>Projects</span>
-      </h2>
+      <SectionTitle number={number} title={title} />
 
       <div className={styles.projectGrid}>
-        {projects.map((project: Project) => (
+        {projects.map((project: ProjectItem) => (
           <div key={project.id} className={styles.projectCard} onClick={() => handleShow(project)}>
             <Image
               className={styles.cardImg}

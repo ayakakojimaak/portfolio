@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import SidebarSection from "@/components/SidebarSection";
 import SidebarSocial from "@/components/SidebarSocial";
-import type { Section } from "@/app/page";
+import type { Section } from "@/config/sections";
 
 interface SidebarWrapperProps {
   sectionOrder: Section[];

@@ -1,32 +1,34 @@
-"use client";
-
 import Link from "next/link";
-import { useTranslation } from "@/components/hooks/useTranslation";
+import type { Dictionary } from "@/locales/translations";
+import type { Locale } from "@/i18n/config";
 import SettingAppearance from "@/components/SettingAppearance";
 import Illustration from "./Illustration";
 import { ExternalLink } from "lucide-react";
 import styles from "./Hero.module.scss";
 
-const Hero: React.FC = () => {
-  const t = useTranslation();
+interface HeroProps {
+  lang: Locale;
+  t: Dictionary["hero"];
+}
 
+const Hero: React.FC<HeroProps> = ({ lang, t }) => {
   return (
     <div id="hero" className={styles.container}>
-      <SettingAppearance />
+      <SettingAppearance lang={lang} />
       <div className={styles.content}>
-        <h1 className={styles.title}>{t.hero.title}</h1>
+        <h1 className={styles.title}>{t.title}</h1>
         <h2 className={styles.role}>
-          {t.hero.role1}
+          {t.role1}
           <br />
-          {t.hero.role2}
+          {t.role2}
         </h2>
-        <p className={styles.description}>{t.hero.description}</p>
+        <p className={styles.description}>{t.description}</p>
         <Link
           className={styles.contact}
-          href={t.hero.link}
+          href={t.link}
           target="_blank"
           rel="noopener noreferrer">
-          <span>{t.hero.contact}</span>
+          <span>{t.contact}</span>
           <ExternalLink width={20} />
         </Link>
       </div>

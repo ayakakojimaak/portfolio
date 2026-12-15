@@ -2,11 +2,17 @@
 
 import { useEffect, useRef } from "react";
 import styles from "./Experience.module.scss";
-import { useTranslation } from "@/components/hooks/useTranslation";
+import SectionTitle from "@/components/SectionTitle";
+import type { Dictionary } from "@/locales/translations";
 
-const Experience = () => {
+interface ExperienceProps {
+  number: string;
+  title: string;
+  experiences: Dictionary["experiences"];
+}
+
+const Experience: React.FC<ExperienceProps> = ({ number, title, experiences }) => {
   const experienceRefs = useRef<(HTMLDivElement | null)[]>([]);
-  const t = useTranslation();
 
   useEffect(() => {
     const items = experienceRefs.current.filter(Boolean) as HTMLDivElement[];
@@ -29,16 +35,13 @@ const Experience = () => {
     });
 
     return () => observer.disconnect();
-  }, []);
+  }, [experiences]);
 
   return (
     <section className="section" id="experience">
-      <h2 className="section-title">
-        <span className="section-number">04</span>
-        <span>Experience</span>
-      </h2>
+      <SectionTitle number={number} title={title} />
 
-      {t.experiences.map((exp, index) => (
+      {experiences.map((exp, index) => (
         <div
           key={exp.id}
           className={styles.experienceItem}

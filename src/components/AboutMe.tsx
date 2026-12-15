@@ -1,19 +1,21 @@
-"use client";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
-import { useTranslation } from "@/components/hooks/useTranslation";
+import SectionTitle from "@/components/SectionTitle";
+import type { Dictionary } from "@/locales/translations";
 import styles from "./AboutMe.module.scss";
 
-const AboutMe: React.FC = () => {
-  const t = useTranslation();
+interface AboutMeProps {
+  number: string;
+  title: string;
+  summary: Dictionary["summary"];
+  about: Dictionary["about"];
+}
 
+const AboutMe: React.FC<AboutMeProps> = ({ number, title, summary, about }) => {
   return (
     <section className="section" id="about-me">
-      <h2 className="section-title">
-        <span className="section-number">01</span>
-        <span>About Me</span>
-      </h2>
+      <SectionTitle number={number} title={title} />
 
       <div className={styles.profileSection}>
         <div className={styles.profileImageCol}>
@@ -29,30 +31,30 @@ const AboutMe: React.FC = () => {
         </div>
         <div className={styles.profileInfoCol}>
           <div>
-            <h3 className={styles.name}>{t.summary.title}</h3>
-            <div className={styles.role}>{t.summary.role}</div>
+            <h3 className={styles.name}>{summary.title}</h3>
+            <div className={styles.role}>{summary.role}</div>
           </div>
           <ul className={styles.experienceList}>
-            {t.summary.experience.map((item, index) => (
+            {summary.experience.map((item, index) => (
               <li key={index} className={styles.experienceItem}>
                 {item}
               </li>
             ))}
           </ul>
           <div className={styles.resumeLink}>
-            <Link href={t.summary.link} target="_blank" rel="noopener noreferrer">
-              <span>{t.summary.resume}</span>
+            <Link href={summary.link} target="_blank" rel="noopener noreferrer">
+              <span>{summary.resume}</span>
             </Link>
           </div>
         </div>
       </div>
 
-      {t.about.subtitle && (
-        <h4 className={styles.subtitle} dangerouslySetInnerHTML={{ __html: t.about.subtitle }}></h4>
+      {about.subtitle && (
+        <h4 className={styles.subtitle} dangerouslySetInnerHTML={{ __html: about.subtitle }}></h4>
       )}
       <p
         className={styles.description}
-        dangerouslySetInnerHTML={{ __html: t.about.description.replace(/\n/g, "<br />") }}></p>
+        dangerouslySetInnerHTML={{ __html: about.description.replace(/\n/g, "<br />") }}></p>
     </section>
   );
 };
