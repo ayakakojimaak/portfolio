@@ -65,6 +65,29 @@ export const translations = {
         ],
       },
       {
+        id: 7,
+        title: "Real-Time Quiz App: UI Design & Front-End Development",
+        tech: ["Next.js", "Tailwind CSS", "Flowbite"],
+        images: [
+          "/assets/images/project/quizoo-01.webp",
+          "/assets/images/project/quizoo-02.webp",
+          "/assets/images/project/quizoo-03.webp",
+          "/assets/images/project/quizoo-04.webp",
+        ],
+        summary:
+          "I worked with a team of four (2 backend engineers and 2 frontend developers) to develop a real-time quiz app.",
+        requirements: [
+          "Design and develop a real-time quiz web application",
+          "Use Next.js and Tailwind CSS for a modern, responsive UI",
+          "Support real-time interactions and player tracking",
+        ],
+        highlights: [
+          "Designed the whole UI and implemented the frontend, ensuring a playful and user-friendly interface",
+          "Built a host panel with real-time features such as pause/resume controls and current question display",
+          "Created a presentation deck for the client",
+        ],
+      },
+      {
         id: 3,
         title: "Front-End Development for Corporate Website",
         tech: ["Nuxt", "Vue.js", "JavaScript"],
@@ -265,6 +288,29 @@ export const translations = {
           "冗長なコードをリファクタリングし、新機能の開発時間を60%短縮",
           "E2Eテストを作成・維持し、リリース後のバグを20%削減",
           "ステークホルダーと協力し、FigmaでUI改善を設計。ユーザー体験を大幅に向上",
+        ],
+      },
+      {
+        id: 7,
+        title: "リアルタイムクイズアプリのUIデザイン＆フロントエンド開発",
+        tech: ["Next.js", "Tailwind CSS", "Flowbite"],
+        images: [
+          "/assets/images/project/quizoo-01.webp",
+          "/assets/images/project/quizoo-02.webp",
+          "/assets/images/project/quizoo-03.webp",
+          "/assets/images/project/quizoo-04.webp",
+        ],
+        summary:
+          "バックエンド2名・フロントエンド2名の4人チームで、リアルタイムクイズアプリを開発しました。",
+        requirements: [
+          "リアルタイムで遊べるクイズWebアプリの設計・開発",
+          "Next.jsとTailwind CSSによるモダンでレスポンシブなUI",
+          "リアルタイムのやり取りと参加者の管理に対応",
+        ],
+        highlights: [
+          "UI全体のデザインとフロントエンドの実装を担当し、親しみやすく使いやすいインターフェースを実現",
+          "一時停止／再開や現在の問題表示など、リアルタイム機能を備えたホスト用パネルを構築",
+          "クライアント向けのプレゼン資料を作成",
         ],
       },
       {
