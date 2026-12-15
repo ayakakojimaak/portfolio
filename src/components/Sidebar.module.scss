@@ -87,6 +87,18 @@ $icon-size: 25px;
       margin-top: 10px;
       height: 100px;
       stroke: currentColor;
+
+      // Hidden from the very first paint (CSS only, so the server-rendered HTML never shows it).
+      // `pathLength={1}` makes the dash values fractions of the line; it is drawn once the hero is scrolled out.
+      line {
+        stroke-dasharray: 1 2;
+        stroke-dashoffset: 1;
+        transition: stroke-dashoffset 1s cubic-bezier(0.4, 0, 0.2, 1);
+      }
+
+      &.lineVisible line {
+        stroke-dashoffset: 0;
+      }
     }
   }
 

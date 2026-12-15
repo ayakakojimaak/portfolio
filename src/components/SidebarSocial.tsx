@@ -2,28 +2,21 @@
 
 import type React from "react";
 import { useEffect, useRef } from "react";
-import { Github, Linkedin, Instagram, Twitter } from "lucide-react";
+import { Github, Linkedin } from "lucide-react";
 import styles from "./Sidebar.module.scss";
 
 const socialLinks = [
   { href: "https://github.com/ayakakojimaak", Icon: Github },
   { href: "https://www.linkedin.com/in/ayakakojimaak/", Icon: Linkedin },
-  { href: "https://www.instagram.com/janekojima/", Icon: Instagram },
-  { href: "https://x.com/_em_penguin/", Icon: Twitter },
 ];
 
 const SidebarSocial: React.FC = () => {
-  const lineRef = useRef<SVGLineElement>(null);
+  const lineRef = useRef<SVGSVGElement>(null);
   const iconRefs = useRef<(HTMLLIElement | null)[]>([]);
 
   useEffect(() => {
     const line = lineRef.current;
     if (!line) return;
-
-    const length = line.getTotalLength();
-    line.style.strokeDasharray = String(length);
-    line.style.strokeDashoffset = String(length);
-    line.style.transition = "stroke-dashoffset 1s cubic-bezier(0.4, 0, 0.2, 1)";
 
     const hero = document.getElementById("hero");
     if (!hero) return;
@@ -31,8 +24,7 @@ const SidebarSocial: React.FC = () => {
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (!entry.isIntersecting) {
-          line.getBoundingClientRect();
-          line.style.strokeDashoffset = "0";
+          line.classList.add(styles.lineVisible);
 
           iconRefs.current.forEach((icon, index) => {
             if (!icon) return;
@@ -67,8 +59,8 @@ const SidebarSocial: React.FC = () => {
           </li>
         ))}
       </ul>
-      <svg className={styles.line} width="2" height="100" viewBox="0 0 2 100">
-        <line ref={lineRef} x1="1" y1="100" x2="1" y2="0" strokeWidth={1.6} />
+      <svg ref={lineRef} className={styles.line} width="2" height="100" viewBox="0 0 2 100">
+        <line x1="1" y1="100" x2="1" y2="0" strokeWidth={1.6} pathLength={1} />
       </svg>
     </div>
   );
