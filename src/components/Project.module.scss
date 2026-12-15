@@ -24,11 +24,9 @@
   border: 1px solid var(--border-color);
 
   .cardImg {
-    display: block;
-    width: 100%;
-    height: auto;
-    aspect-ratio: 16 / 9;
+    height: 220px;
     object-fit: cover;
+    width: 100%;
   }
 
   .cardBody {
@@ -284,7 +282,7 @@
   margin-bottom: 1rem;
 }
 
-// Modal: show the whole image (cards crop to 16:9, the dialog does not)
+// Modal: show the whole image without cropping
 .carouselImage {
   display: block;
   width: 100%;
@@ -341,6 +339,14 @@
   }
 }
 
+@media (max-width: variables.$breakpoint-md) {
+  .projectCard {
+    .cardImg {
+      height: 180px;
+    }
+  }
+}
+
 .projectDescription {
   font-size: 0.95rem;
   line-height: 1.7;
@@ -348,6 +354,10 @@
 
 @media (max-width: variables.$breakpoint-sm) {
   .projectCard {
+    .cardImg {
+      height: 160px;
+    }
+
     .cardBody {
       padding: 1rem;
 
