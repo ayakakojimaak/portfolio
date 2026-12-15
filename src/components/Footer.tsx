@@ -4,6 +4,7 @@ import styles from "./Footer.module.scss";
 /** Social icons are shown below 1300px, where the fixed sidebar is hidden. The copyright is always shown. */
 const Footer: React.FC = () => (
   <footer className={styles.footer}>
+    <p className={styles.message}>Let’s make something amazing together!</p>
     <ul className={styles.social}>
       {socialLinks.map(({ label, href, Icon }) => (
         <li key={label}>
