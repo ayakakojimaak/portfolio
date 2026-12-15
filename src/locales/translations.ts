@@ -30,7 +30,7 @@ export const translations = {
       description:
         "As a Front-End Developer with 6 years of experience and a background as a graphic designer for 4+ years, I combine technical expertise with a strong design sensibility to create user-friendly and visually engaging digital experiences.",
       contact: "LinkedIn",
-      link: "https://www.linkedin.com/in/ayaka-kojima/",
+      link: "https://www.linkedin.com/in/ayakakojimaak/",
     },
     summary: {
       title: "Ayaka Kojima",
@@ -41,7 +41,7 @@ export const translations = {
         "React.js, Next.js, TypeScript, Figma",
       ],
       resume: "LinkedIn",
-      link: "https://www.linkedin.com/in/ayaka-kojima/",
+      link: "https://www.linkedin.com/in/ayakakojimaak/",
     },
     about: {
       subtitle:
@@ -144,7 +144,7 @@ export const translations = {
     experiences: [
       {
         id: 5,
-        title: "Freelance Front-End Developer & Designer",
+        title: "Front-End Developer & Designer",
         company: "Freelance",
         period: "December 2024 - Present",
         details: [
@@ -347,7 +347,7 @@ export const translations = {
     experiences: [
       {
         id: 5,
-        title: "フリーランス フロントエンドエンジニア & デザイナー",
+        title: "フロントエンドエンジニア & デザイナー",
         company: "フリーランス",
         period: "2024年12月 - 現在",
         details: [
