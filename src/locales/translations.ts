@@ -282,7 +282,7 @@ export const translations = {
     projects: [
       {
         id: 1,
-        title: "SaaSプラットフォームのフロントエンド開発＆UIデザイン",
+        title: "SaaSサービスのフロントエンド開発＆UIデザイン",
         tech: ["React", "TypeScript", "Figma"],
         images: ["/assets/images/project/yoom-01.webp", "/assets/images/project/yoom-02.webp"],
         summary:
@@ -299,8 +299,8 @@ export const translations = {
         title: "クイズアプリのUIデザイン＆フロントエンド開発",
         tech: ["Next.js", "Tailwind CSS", "Flowbite"],
         images: [
-          "/assets/images/project/quizoo-01.webp",
           "/assets/images/project/quizoo-02.webp",
+          "/assets/images/project/quizoo-01.webp",
           "/assets/images/project/quizoo-03.webp",
           "/assets/images/project/quizoo-04.webp",
         ],
@@ -367,9 +367,6 @@ export const translations = {
         images: [
           "/assets/images/project/protein-01.webp",
           "/assets/images/project/protein-02.webp",
-          "/assets/images/project/protein-03.webp",
-          "/assets/images/project/protein-04.webp",
-          "/assets/images/project/protein-05.webp",
         ],
         summary:
           "女性向けプロテインサプリメントのブランドパッケージをデザインし、視覚的に魅力的でユーザーフレンドリーなデザインを作成しました。",
