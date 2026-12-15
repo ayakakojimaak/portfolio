@@ -218,7 +218,7 @@ export const translations = {
       description:
         "フロントエンドエンジニア／デザイナー Ayaka Kojima のポートフォリオサイト。デザインとコードの両面から、使いやすく魅力的なUIを実装してきた制作実績を紹介しています。",
     },
-    sections: { "about-me": "自己紹介", projects: "プロジェクト", skills: "スキル", experience: "職務経歴" },
+    sections: { "about-me": "About Me", projects: "Projects", skills: "Skills", experience: "Experience" },
     skills: [
       { category: "Coding languages", items: ["HTML5", "CSS3", "SASS", "TypeScript", "JavaScript", "PHP"] },
       { category: "Frameworks", items: ["React.js", "Next.js"] },
