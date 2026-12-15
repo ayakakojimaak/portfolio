@@ -28,7 +28,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           about={t.about}
         />
         <div id="content">
-          <Project number={section.projects.key} title={section.projects.title} projects={t.projects} />
+          <Project number={section.projects.key} title={section.projects.title} projects={t.projects} labels={t.labels} />
           <Skills number={section.skills.key} title={section.skills.title} groups={t.skills} />
           <Experience
             number={section.experience.key}
