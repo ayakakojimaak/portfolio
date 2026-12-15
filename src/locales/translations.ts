@@ -177,7 +177,7 @@ export const translations = {
           {
             project: "Talented NextJS Developer / Web Designer Needed",
             rating: 5,
-            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\n\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
+            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
           },
         ],
       },
@@ -277,7 +277,7 @@ export const translations = {
     about: {
       subtitle: "",
       description:
-        "はじめまして、小島彩加と申します。<br />デザイナーのバックグラウンドを持つフロントエンドエンジニアとして、現在はReactやTypeScriptを中心にWebアプリケーションやWebサイトの開発に携わっています。<br />デザイナーとして培った経験を活かし、Figmaのデザインやブランドのコンセプト、UIの細かな意図まで理解したうえで実装することを大切にしています。また、見た目の再現性だけでなく、コンポーネントの共通化やコードのモジュール化による保守性・拡張性の向上、パフォーマンスやテストを考慮した品質の高い開発にも取り組んできました。<br />デザインと技術の両方の視点から課題を捉え、使いやすさと技術的な品質を兼ね備えたプロダクトづくりに貢献します。<br />趣味は格闘技、洋画鑑賞、ネコと遊ぶことです🐱",
+        "はじめまして、小島彩加と申します。<br />デザイナーのバックグラウンドを持つフロントエンドエンジニアとして、現在はReactやTypeScriptを中心にWebアプリケーションの開発に携わっています。<br />デザイナーとして培った経験を活かし、デザインやブランドのコンセプトまで理解したうえで実装することを大切にしています。また、見た目の再現性だけでなく、コンポーネントの共通化やコードのモジュール化による保守性・拡張性の向上、パフォーマンスやテストを考慮した品質の高い開発にも取り組んできました。<br />デザインと技術の両方の視点から課題を捉え、使いやすさと技術的な品質を兼ね備えたプロダクトづくりに貢献します。<br />趣味は格闘技、洋画鑑賞、ネコと遊ぶことです🐱",
     },
     projects: [
       {
@@ -403,7 +403,7 @@ export const translations = {
           {
             project: "Talented NextJS Developer / Web Designer Needed",
             rating: 5,
-            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\n\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
+            text: "Ayaka is very professional and diligent. Her work surpassed my expectations and I will most definitely come back to her once I have more front-end work to do.\nI HIGHLY recommend her for all front-end work. Be clear with what you are looking for and she will deliver.",
           },
         ],
       },
