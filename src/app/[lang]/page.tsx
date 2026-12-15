@@ -4,6 +4,7 @@ import AboutMe from "@/components/AboutMe";
 import Project from "@/components/Project";
 import Experience from "@/components/Experience";
 import Skills from "@/components/Skills";
+import Footer from "@/components/Footer";
 import SidebarWrapper from "@/components/SidebarWrapper";
 import { sections, type Section } from "@/config/sections";
 import { isLocale } from "@/i18n/config";
@@ -38,6 +39,7 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <SidebarWrapper sectionOrder={sectionOrder} />
         </div>
       </main>
+      <Footer />
     </div>
   );
 }

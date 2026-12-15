@@ -1,0 +1,39 @@
+.footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  padding: 2.5rem 1rem 2rem;
+  border-top: 1px solid var(--border-color);
+}
+
+.social {
+  display: flex;
+  gap: 1.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+
+  a {
+    display: flex;
+    color: var(--text-color);
+    transition: color 0.3s ease;
+
+    &:hover {
+      color: var(--primary-color);
+    }
+  }
+}
+
+.copy {
+  margin: 0;
+  font-size: 0.8rem;
+  color: var(--medium-emphasis);
+}
+
+// The sidebar's social icons take over on wide screens
+@media screen and (min-width: 1300px) {
+  .footer {
+    display: none;
+  }
+}
