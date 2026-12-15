@@ -31,9 +31,9 @@
   color: var(--medium-emphasis);
 }
 
-// The sidebar's social icons take over on wide screens
+// The sidebar's social icons take over on wide screens; the copyright stays
 @media screen and (min-width: 1300px) {
-  .footer {
+  .social {
     display: none;
   }
 }

@@ -1,7 +1,7 @@
 import { socialLinks } from "@/config/social";
 import styles from "./Footer.module.scss";
 
-/** Shown below 1300px, where the fixed sidebar (with its social icons) is hidden. */
+/** Social icons are shown below 1300px, where the fixed sidebar is hidden. The copyright is always shown. */
 const Footer: React.FC = () => (
   <footer className={styles.footer}>
     <ul className={styles.social}>
