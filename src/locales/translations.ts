@@ -383,8 +383,8 @@ export const translations = {
     experiences: [
       {
         id: 5,
-        title: "Front-End Developer & Designer",
-        company: "フリーランス",
+        title: "フロントエンドエンジニア & デザイナー",
+        company: "Freelance",
         period: "2024年12月 - 現在",
         details: [
           "海外クライアント（米国・オーストラリア）向けに、デザインからフロントエンドまでを提供。",

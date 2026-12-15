@@ -64,11 +64,13 @@ const Experience: React.FC<ExperienceProps> = ({ number, title, experiences }) =
             <div className={styles.reviews}>
               {exp.reviews.map((review) => (
                 <figure key={review.project} className={styles.review}>
-                  <figcaption className={styles.reviewProject}>{review.project}</figcaption>
-                  <div className={styles.stars} role="img" aria-label={`${review.rating} / 5`}>
-                    {"★".repeat(review.rating)}
-                    {"☆".repeat(5 - review.rating)}
-                  </div>
+                  <figcaption className={styles.reviewHeader}>
+                    <span className={styles.reviewProject}>{review.project}</span>
+                    <span className={styles.stars} role="img" aria-label={`${review.rating} / 5`}>
+                      {"★".repeat(review.rating)}
+                      {"☆".repeat(5 - review.rating)}
+                    </span>
+                  </figcaption>
                   <blockquote className={styles.reviewText}>
                     {review.text.split("\n\n").map((paragraph, i) => (
                       <p key={i}>{paragraph}</p>

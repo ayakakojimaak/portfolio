@@ -74,8 +74,7 @@
 .reviews {
   display: grid;
   gap: 1rem;
-  margin-top: 1.25rem;
-  padding-left: 1rem;
+  margin-top: 1.5rem;
 }
 
 .review {
@@ -85,17 +84,26 @@
   border-radius: 8px;
 }
 
+.reviewHeader {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.25rem 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
 .reviewProject {
   font-family: variables.$font-family-text;
-  font-size: 0.85rem;
+  font-size: 0.95rem;
   font-weight: 600;
-  color: var(--medium-emphasis);
+  color: var(--text-color);
 }
 
 .stars {
-  margin: 0.25rem 0 0.5rem;
+  flex-shrink: 0;
   color: #f5a623;
   letter-spacing: 0.1em;
+  white-space: nowrap;
 }
 
 .reviewText {
