@@ -354,6 +354,35 @@
 }
 
 @media (max-width: variables.$breakpoint-sm) {
+  // Modal: a compact fixed header so the content gets the room
+  .dialog {
+    width: 94vw;
+    max-height: 92dvh;
+  }
+
+  .dialogContent {
+    max-height: 92dvh;
+  }
+
+  .dialogHeader {
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 0.75rem 0.5rem 1rem;
+  }
+
+  .dialogTitle {
+    font-size: 1.05rem;
+    line-height: 1.35;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    overflow: hidden;
+  }
+
+  .dialogBody {
+    padding: 0.5rem 1rem 1rem;
+  }
+
   .projectCard {
     .cardImg {
       height: 160px;
