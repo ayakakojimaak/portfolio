@@ -3,11 +3,13 @@
 import type React from "react";
 import { useEffect, useRef } from "react";
 import { Github, Linkedin } from "lucide-react";
+import Upwork from "./icons/Upwork";
 import styles from "./Sidebar.module.scss";
 
 const socialLinks = [
   { href: "https://github.com/ayakakojimaak", Icon: Github },
   { href: "https://www.linkedin.com/in/ayakakojimaak/", Icon: Linkedin },
+  { href: "https://www.upwork.com/freelancers/~01ae611c01ac66b6b1", Icon: Upwork },
 ];
 
 const SidebarSocial: React.FC = () => {
